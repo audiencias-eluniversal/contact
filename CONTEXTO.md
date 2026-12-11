@@ -17,6 +17,7 @@ Una carpeta por cliente/producto, con una o más páginas HTML:
 | `promotora-dirc` | `la-ramada-caribe.html`, `nuevo-ramada-caribe.html` |
 | `PyM` | `hogar.html`, `salud.html`, `vehiculos.html` |
 | `supergiros` | `soat-nov-2026.html` |
+| `usb` | `posgrado-dic2026.html` |
 
 `pixel_meta.txt` contiene el snippet oficial del Pixel de Meta de El Universal.
 
