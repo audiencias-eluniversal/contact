@@ -78,7 +78,7 @@
         let seconds = 3; // Tiempo de espera en segundos
 
         // Define aquí tu enlace personalizado único
-        const urlDestino = "https://wa.link/vq9lqx";
+        const urlDestino = "https://api.whatsapp.com/send?phone=573145365500&text=Hola%2C%20vengo%20desde%20El%20Universal%20y%20me%20interesa%20apartar%20una%20cita";
 
         let yaRedirigido = false;
 
@@ -124,7 +124,7 @@
         !function (f, b, e, v, n, t, s) {
             if (f.fbq) return; n = f.fbq = function () {
                 n.callMethod ?
-                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
             };
             if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
             n.queue = []; t = b.createElement(e); t.async = !0;
