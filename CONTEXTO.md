@@ -11,6 +11,7 @@ Una carpeta por cliente/producto, con una o más páginas HTML:
 | Carpeta | Páginas |
 |---|---|
 | `educate` | `educate-para-el-saber-2027.html` |
+| `escanografia-bocagrande` | `agenda-tu-cita.html` |
 | `luchy-coach` | `neuro-reset.html` (plantilla base) |
 | `magic-and-moments` | `despedida-de-soltera.html`, `pedida-de-mano.html` |
 | `multydrink` | `multydrink.html` (destino: `http://yux.fi/Multydrink`, un enlace especial de WhatsApp) |
