@@ -15,6 +15,7 @@ Publicadas con GitHub Pages en `https://audiencias-eluniversal.github.io/contact
 - `promotora-dirc` – La Ramada Caribe
 - `PyM` – hogar, salud, vehículos
 - `supergiros` – SOAT
+- `unisinu` – Pregrado Universidad del Sinú Seccional Cartagena
 - `usb` – Posgrado Universidad de San Buenaventura Cartagena
 
 ## Crear o actualizar una página

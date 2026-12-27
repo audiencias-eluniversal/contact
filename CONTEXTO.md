@@ -19,6 +19,7 @@ Una carpeta por cliente/producto, con una o más páginas HTML:
 | `promotora-dirc` | `la-ramada-caribe.html`, `nuevo-ramada-caribe.html` |
 | `PyM` | `hogar.html`, `salud.html`, `vehiculos.html` |
 | `supergiros` | `soat-nov-2026.html` |
+| `unisinu` | `pregrado-2027-1p.html` |
 | `usb` | `posgrado-dic2026.html` |
 
 `pixel_meta.txt` contiene el snippet oficial del Pixel de Meta de El Universal.
@@ -55,6 +56,10 @@ Toda página nueva o actualizada debe registrar el evento de contacto justo ante
 - Al actualizar una página existente que no lo tenga, agregarlo.
 
 Verificación: Events Manager > Probar eventos (Meta) y pestaña de eventos en GoatCounter.
+
+## Regla: sin imágenes ni etiquetas de imagen
+
+Toda página nueva debe crearse **sin `og:image`, `twitter:image` ni ninguna otra etiqueta o referencia relativa a imágenes** (incluyendo rutas locales o URLs externas de imágenes en la vista previa o en el contenido).
 
 ## Convenciones
 
