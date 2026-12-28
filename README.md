@@ -8,6 +8,7 @@ Publicadas con GitHub Pages en `https://audiencias-eluniversal.github.io/contact
 
 - `educate` – Edúcate para el Saber (PreICFES)
 - `escanografia-bocagrande` – Escanografía Bocagrande (Agenda tu cita)
+- `gemarl` – Gemarl (Bordados computarizados)
 - `luchy-coach` – Neuro Reset
 - `magic-and-moments` – despedida de soltera, pedida de mano
 - `multydrink` – Multydrink
